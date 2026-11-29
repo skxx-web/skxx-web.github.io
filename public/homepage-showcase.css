@@ -108,11 +108,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-showcase-track {
-    animation: none;
-  }
-}
 
 @media (max-width: 640px) {
   .hero {
