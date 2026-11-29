@@ -38,6 +38,19 @@
     'для бизнеса.': 'fit your business.',
     'Создадим для вашего бизнеса уникальный сайт под ключ. Наша команда дизайнеров и разработчиков продумывает идею, визуальный стиль и структуру — и доводит проект до запуска.': 'We create distinctive, turnkey websites for businesses. Our design and development team shapes the concept, visual identity and structure — then takes each project through launch.',
     'Обсудить задачу': 'Discuss your project',
+    'Позвольте нам помочь!': 'Let us help you!',
+    'Оставьте свои контакты, и мы предложим вам индивидуальное решение, исходя из особенностей вашего бизнеса.': 'Leave your contact details, and we’ll suggest an individual solution tailored to your business.',
+    'Имя:': 'Name:',
+    'Например: Елена': 'e.g. Elena',
+    'E-mail:': 'Email:',
+    'domain@mail.ru': 'name@example.com',
+    'Отправить': 'Send',
+    'Закрыть окно': 'Close dialog',
+    'Отправляем заявку…': 'Sending your request…',
+    'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами по электронной почте.': 'Thank you! Your request has been sent. We’ll contact you by email.',
+    'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту:': 'We couldn’t send your request. Please try again or email us:',
+    'Написать нам на почту': 'Email us',
+    'Отправляя форму, вы соглашаетесь на обработку имени и email для ответа на ваше обращение. Отправку формы обеспечивает FormSubmit.': 'By sending this form, you agree that your name and email may be processed so we can respond. FormSubmit provides the form-delivery service.',
     'Индивидуальный дизайн': 'Custom design',
     'Адаптация под все экраны': 'Responsive on every screen',
     'Ваш бизнес': 'Your business',
@@ -126,6 +139,19 @@
     'для бизнеса.': 'para empresas.',
     'Создадим для вашего бизнеса уникальный сайт под ключ. Наша команда дизайнеров и разработчиков продумывает идею, визуальный стиль и структуру — и доводит проект до запуска.': 'Creamos sitios web únicos y llave en mano para empresas. Nuestro equipo de diseño y desarrollo define la idea, la identidad visual y la estructura, y acompaña el proyecto hasta su lanzamiento.',
     'Обсудить задачу': 'Cuéntanos tu proyecto',
+    'Позвольте нам помочь!': '¡Permítenos ayudarte!',
+    'Оставьте свои контакты, и мы предложим вам индивидуальное решение, исходя из особенностей вашего бизнеса.': 'Déjanos tus datos de contacto y te propondremos una solución personalizada según las características de tu negocio.',
+    'Имя:': 'Nombre:',
+    'Например: Елена': 'Por ejemplo: Elena',
+    'E-mail:': 'Correo electrónico:',
+    'domain@mail.ru': 'nombre@ejemplo.com',
+    'Отправить': 'Enviar',
+    'Закрыть окно': 'Cerrar ventana',
+    'Отправляем заявку…': 'Enviando tu solicitud…',
+    'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами по электронной почте.': '¡Gracias! Hemos recibido tu solicitud. Nos pondremos en contacto contigo por correo electrónico.',
+    'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту:': 'No se pudo enviar tu solicitud. Inténtalo de nuevo o escríbenos:',
+    'Написать нам на почту': 'Escribirnos por correo',
+    'Отправляя форму, вы соглашаетесь на обработку имени и email для ответа на ваше обращение. Отправку формы обеспечивает FormSubmit.': 'Al enviar este formulario, aceptas que usemos tu nombre y correo electrónico para responderte. FormSubmit presta el servicio de envío.',
     'Индивидуальный дизайн': 'Diseño a medida',
     'Адаптация под все экраны': 'Adaptado a todas las pantallas',
     'Ваш бизнес': 'Tu negocio',
@@ -214,6 +240,19 @@
     'для бизнеса.': 'für Unternehmen.',
     'Создадим для вашего бизнеса уникальный сайт под ключ. Наша команда дизайнеров и разработчиков продумывает идею, визуальный стиль и структуру — и доводит проект до запуска.': 'Wir erstellen individuelle, schlüsselfertige Websites für Unternehmen. Unser Design- und Entwicklungsteam erarbeitet Konzept, visuellen Stil und Struktur und begleitet das Projekt bis zum Start.',
     'Обсудить задачу': 'Projekt besprechen',
+    'Позвольте нам помочь!': 'Wir helfen Ihnen gern!',
+    'Оставьте свои контакты, и мы предложим вам индивидуальное решение, исходя из особенностей вашего бизнеса.': 'Hinterlassen Sie Ihre Kontaktdaten. Wir schlagen Ihnen eine individuelle Lösung vor, die zu Ihrem Unternehmen passt.',
+    'Имя:': 'Name:',
+    'Например: Елена': 'Zum Beispiel: Elena',
+    'E-mail:': 'E-Mail:',
+    'domain@mail.ru': 'name@beispiel.de',
+    'Отправить': 'Senden',
+    'Закрыть окно': 'Dialog schließen',
+    'Отправляем заявку…': 'Anfrage wird gesendet…',
+    'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами по электронной почте.': 'Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns per E-Mail bei Ihnen.',
+    'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту:': 'Ihre Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns:',
+    'Написать нам на почту': 'Uns eine E-Mail senden',
+    'Отправляя форму, вы соглашаетесь на обработку имени и email для ответа на ваше обращение. Отправку формы обеспечивает FormSubmit.': 'Mit dem Absenden stimmen Sie zu, dass wir Ihren Namen und Ihre E-Mail-Adresse zur Beantwortung Ihrer Anfrage verarbeiten. Der Versand erfolgt über FormSubmit.',
     'Индивидуальный дизайн': 'Individuelles Design',
     'Адаптация под все экраны': 'Für alle Bildschirmgrößen optimiert',
     'Ваш бизнес': 'Ihr Unternehmen',
@@ -302,6 +341,19 @@
     'для бизнеса.': '助力企业。',
     'Создадим для вашего бизнеса уникальный сайт под ключ. Наша команда дизайнеров и разработчиков продумывает идею, визуальный стиль и структуру — и доводит проект до запуска.': '为企业打造独特的一站式网站。我们的设计与开发团队负责构思、视觉风格和网站结构，并协助项目上线。',
     'Обсудить задачу': '沟通需求',
+    'Позвольте нам помочь!': '让我们为您提供帮助！',
+    'Оставьте свои контакты, и мы предложим вам индивидуальное решение, исходя из особенностей вашего бизнеса.': '留下您的联系方式，我们将根据您企业的特点，为您提供个性化解决方案。',
+    'Имя:': '姓名：',
+    'Например: Елена': '例如：Elena',
+    'E-mail:': '电子邮箱：',
+    'domain@mail.ru': 'name@example.com',
+    'Отправить': '提交',
+    'Закрыть окно': '关闭窗口',
+    'Отправляем заявку…': '正在发送请求…',
+    'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами по электронной почте.': '感谢您！您的请求已发送，我们将通过电子邮件与您联系。',
+    'Не удалось отправить заявку. Попробуйте ещё раз или напишите нам на почту:': '请求发送失败。请重试，或发送邮件联系我们：',
+    'Написать нам на почту': '给我们发送邮件',
+    'Отправляя форму, вы соглашаетесь на обработку имени и email для ответа на ваше обращение. Отправку формы обеспечивает FormSubmit.': '提交即表示您同意我们处理您的姓名和邮箱，以便回复您的请求。表单由 FormSubmit 提供技术发送服务。',
     'Индивидуальный дизайн': '定制设计',
     'Адаптация под все экраны': '适配各种屏幕',
     'Ваш бизнес': '让您的业务',
@@ -817,6 +869,13 @@
       }
       text = replaceRubles(text, currency, rate, locale);
       node.nodeValue = `${leading}${text}${trailing}`;
+    }
+    for (const element of document.querySelectorAll('[data-i18n-placeholder]')) {
+      const key = element.getAttribute('data-i18n-placeholder') || '';
+      const placeholder = language === 'ru'
+        ? key
+        : ((dictionary && dictionary[key]) || EN[key] || key);
+      element.setAttribute('placeholder', placeholder);
     }
     if (isCasePage) {
       document.documentElement.lang = language === 'zh' ? 'zh-Hans' : language;
